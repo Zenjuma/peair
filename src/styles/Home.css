@@ -1,0 +1,30 @@
+ .buttons {
+  display: flex;
+  flex-direction: row;
+  grid: row;
+  width: 100%; 
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.tab-btn {
+  flex: 1; 
+  border: none;
+  padding: 12px 0;
+  background: #6b5b5b;
+  color: rgb(248, 238, 238);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.tab-btn:first-child {
+  border-right: 1px solid #685353;
+}
+
+.tab-btn.active {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  }   
+

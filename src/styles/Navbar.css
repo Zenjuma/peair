@@ -1,0 +1,55 @@
+.navbar {
+    background-color: rgb(133, 214, 133);
+}
+
+.chrome-tab {
+  background: linear-gradient(#ececec, #dcdcdc);
+  border: 1px solid #b1b1b1;
+  border-radius: 8px 8px 0 0; /* top-rounded like Chrome tabs */
+  padding: 6px 14px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+
+  /* Chrome-style shadow */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+
+  /* Remove default button look */
+  outline: none;
+  border-bottom: none;
+}
+
+.chrome-tab:hover {
+  background: linear-gradient(#ffffff, #e5e5e5);
+}
+
+.chrome-tab:active {
+  background: linear-gradient(#dcdcdc, #c7c7c7);
+}
+
+
+.button-row {
+  display: flex;
+  justify-content: space-evenly;  /* evenly spaced */
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.chrome-tab {
+  flex: 1;               /* makes both buttons equal width */
+  margin: 0 10px;        /* gap between buttons */
+  text-align: center;
+  background: linear-gradient(#ececec, #dcdcdc);
+  border: 1px solid #b1b1b1;
+  border-radius: 8px 8px 0 0;
+  padding: 6px 14px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  border-bottom: none;
+}
+
+.image {
+  width: 50px;
+}
